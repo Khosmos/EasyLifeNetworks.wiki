@@ -1,0 +1,1 @@
+* test for the implementation of nx centos7
