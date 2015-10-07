@@ -1,1 +1,0 @@
-* **Elements and developing modules** ([here](https://github.com/Khosmos/EasyLifeNetworks/wiki/Elements-and-developing-modules))
